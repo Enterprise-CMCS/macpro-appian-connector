@@ -44,7 +44,7 @@
     "@vitest/coverage-v8": "^3.2.1",
     "@vitest/ui": "^3.2.1",
     "aws-cdk": "2.1126.0",
-    "aws-cdk-lib": "2.257.0",
+    "aws-cdk-lib": "2.260.0",
     "aws-sdk-client-mock": "^2.0.1",
     "constructs": "^10.0.0",
     "dotenv": "^16.0.3",
@@ -52,7 +52,7 @@
     "prettier": "2.7.1",
     "semantic-release": "^19.0.5",
     "typescript": "^5.0.0",
-    "vitest": "^3.2.6"
+    "vitest": "^4.1.11"
   },
   "release": {
     "branches": [
